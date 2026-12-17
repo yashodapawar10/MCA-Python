@@ -39,3 +39,4 @@ print("Average Revenue per Order:", round(df["Revenue"].mean(), 2))
 print("Highest Order Revenue:", round(df["Revenue"].max(), 2))
 print("Lowest Order Revenue:", round(df["Revenue"].min(), 2))
 print("Total Orders:", df["OrderID"].count())
+
